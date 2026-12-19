@@ -12,6 +12,14 @@
       "checksum": "sha256:fc1a9976a07bf977d226fc3c986cf55ebff1595ce0344536f2c612e3bc26b8b1",
       "dependencies": {},
       "releasedAt": "2026-11-02T03:03:52Z"
+    },
+    {
+      "version": "0.4.1",
+      "changelog": "Data Quality now creates and duplicates reviews, adds actions and saves the review list when Cove is opened over plain HTTP on a LAN address. Previously these failed with \"crypto.randomUUID is not a function\" unless Cove was opened over HTTPS or from localhost.",
+      "minCoveVersion": "1.6.0",
+      "downloadUrl": "https://github.com/MinasukiHikimuna/MidnightRider-Cove/releases/download/com.midnightrider.data-quality/v0.4.1/com.midnightrider.data-quality-0.4.1.zip",
+      "checksum": "sha256:82045e3e301bd5dd1cd0427e7fb85cee1ea1376451ae2858b417fe034a2e2b92",
+      "dependencies": {}
     }
   ],
   "name": "Data Quality",
