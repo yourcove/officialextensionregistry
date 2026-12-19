@@ -25,6 +25,12 @@
         "cove.community.ai.core": ">=0.6.0"
       },
       "releasedAt": "2026-11-04T02:41:26Z"
+    },
+    {
+      "version": "0.3.3",
+      "changelog": "Segment Studio now loads when Cove authentication is disabled. Previously every Segment Studio request was rejected and the page showed \"Unable to load Segment Studio.\" With authentication enabled, Cove API tokens and extension sign-ins now reach Segment Studio too, while each endpoint still requires its Cove permissions.",
+      "minCoveVersion": "1.7.0",
+      "downloadUrl": "https://github.com/MinasukiHikimuna/MidnightRider-Cove/releases/download/com.midnightrider.segment-studio/v0.3.3/com.midnightrider.segment-studio-0.3.3.zip"
     }
   ],
   "name": "Segment Studio",
