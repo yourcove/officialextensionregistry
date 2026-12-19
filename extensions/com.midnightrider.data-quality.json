@@ -19,7 +19,8 @@
       "minCoveVersion": "1.6.0",
       "downloadUrl": "https://github.com/MinasukiHikimuna/MidnightRider-Cove/releases/download/com.midnightrider.data-quality/v0.4.1/com.midnightrider.data-quality-0.4.1.zip",
       "checksum": "sha256:82045e3e301bd5dd1cd0427e7fb85cee1ea1376451ae2858b417fe034a2e2b92",
-      "dependencies": {}
+      "dependencies": {},
+      "releasedAt": "2026-12-19T04:49:04Z"
     }
   ],
   "name": "Data Quality",
