@@ -36,6 +36,16 @@
         "cove.community.ai.core": ">=0.6.0"
       },
       "releasedAt": "2026-12-19T04:28:47Z"
+    },
+    {
+      "version": "0.3.4",
+      "changelog": "Segment Studio now saves edits when Cove is opened over plain HTTP on a LAN address. Previously Move to bin hung at \"Moving 1 segment to recycling bin\u2026\" and creating, retiming, retagging and reviewing segments failed, mostly without a message, unless Cove was opened over HTTPS or from localhost.",
+      "minCoveVersion": "1.7.0",
+      "downloadUrl": "https://github.com/MinasukiHikimuna/MidnightRider-Cove/releases/download/com.midnightrider.segment-studio/v0.3.4/com.midnightrider.segment-studio-0.3.4.zip",
+      "checksum": "sha256:d977497ffe87b42c07af11bf85b1b2673526422060ff9ba938f4ea1aae1c13d5",
+      "dependencies": {
+        "cove.community.ai.core": ">=0.6.0"
+      }
     }
   ],
   "name": "Segment Studio",
