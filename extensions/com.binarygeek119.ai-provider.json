@@ -7,7 +7,11 @@
   "kind": "extension",
   "repositoryUrl": "https://github.com/binarygeek119/cove-ai-plugins",
   "readmeUrl": "https://raw.githubusercontent.com/binarygeek119/cove-ai-plugins/main/plugins/ai-provider/README.md",
-  "categories": ["ai", "tools", "integration"],
+  "categories": [
+    "ai",
+    "tools",
+    "integration"
+  ],
   "screenshots": [],
   "versions": [
     {
@@ -15,28 +19,36 @@
       "changelog": "Initial shared provider: Venice/OpenAI-compatible chat and speech for other plugins.",
       "minCoveVersion": "1.4.0",
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/ai-provider/v0.1.0/com.binarygeek119.ai-provider-0.1.0.zip",
-      "dependencies": {}
+      "dependencies": {},
+      "checksum": "sha256:bd79f2277b30c4ee37af8b9bc2317eb9d922116d8458b729a414e5d2aaa7ea78",
+      "releasedAt": "2026-12-20T17:23:35Z"
     },
     {
       "version": "0.2.0",
       "changelog": "Adds image generation (Venice 16:9 /image/generate and OpenAI-compatible /images/generations) for cover plugins.",
       "minCoveVersion": "1.4.0",
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/ai-provider/v0.2.0/com.binarygeek119.ai-provider-0.2.0.zip",
-      "dependencies": {}
+      "dependencies": {},
+      "checksum": "sha256:65e59635a4f9f5aacaa2414cd61a778dc657ff05d22d4e2869c77bc060727684",
+      "releasedAt": "2026-12-20T17:23:35Z"
     },
     {
       "version": "0.2.1",
       "changelog": "Keep Venice images when the API still returns image bytes, even if a content-violation header is set.",
       "minCoveVersion": "1.4.0",
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/ai-provider/v0.2.1/com.binarygeek119.ai-provider-0.2.1.zip",
-      "dependencies": {}
+      "dependencies": {},
+      "checksum": "sha256:50b834a35f476275407d94429f2869783bd6831c917ab508517bf3e0fce8534c",
+      "releasedAt": "2026-12-20T17:23:35Z"
     },
     {
       "version": "0.2.2",
       "changelog": "Treat Venice content-violation as a refusal so cover jobs can retry with less prompt content.",
       "minCoveVersion": "1.4.0",
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/ai-provider/v0.2.2/com.binarygeek119.ai-provider-0.2.2.zip",
-      "dependencies": {}
+      "dependencies": {},
+      "checksum": "sha256:a78fc56758d695387a84dd4aca1e5709cb41e7b23b56a00b578d75ea6761750a",
+      "releasedAt": "2026-12-20T17:23:35Z"
     }
   ]
 }

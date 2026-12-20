@@ -17,7 +17,8 @@
       "minCoveVersion": "1.5.1",
       "downloadUrl": "https://github.com/jiwenjimiran/cove-split-scenes/releases/download/v0.1.7/cove-split-scenes-0.1.7.zip",
       "dependencies": {},
-      "checksum": "sha256:97570ac286efbd35ef96929a34b4127bd8a4258cd1f489b2f916262adb383501"
+      "checksum": "sha256:97570ac286efbd35ef96929a34b4127bd8a4258cd1f489b2f916262adb383501",
+      "releasedAt": "2026-12-20T17:23:35Z"
     }
   ]
 }

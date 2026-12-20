@@ -21,7 +21,9 @@
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/media-covers/v0.1.0/com.binarygeek119.media-covers-0.1.0.zip",
       "dependencies": {
         "com.binarygeek119.ai-provider": ">=0.2.0"
-      }
+      },
+      "checksum": "sha256:11da90479cfae6037d0a2bc9bb8979981a257d0bcb6042e0910f1668c678d931",
+      "releasedAt": "2026-12-20T17:23:35Z"
     },
     {
       "version": "0.1.4",
@@ -30,7 +32,9 @@
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/media-covers/v0.1.4/com.binarygeek119.media-covers-0.1.4.zip",
       "dependencies": {
         "com.binarygeek119.ai-provider": ">=0.2.0"
-      }
+      },
+      "checksum": "sha256:eaca7d5985c93fd14c33d22f411a6ff3b967c78abacc6bdb1102f30faf88efcc",
+      "releasedAt": "2026-12-20T17:23:35Z"
     },
     {
       "version": "0.1.5",
@@ -39,7 +43,9 @@
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/media-covers/v0.1.5/com.binarygeek119.media-covers-0.1.5.zip",
       "dependencies": {
         "com.binarygeek119.ai-provider": ">=0.2.1"
-      }
+      },
+      "checksum": "sha256:f669d8410bbd00a61e3df38b0e6ff9c7e949f9a444d9c98f02deec280c35c444",
+      "releasedAt": "2026-12-20T17:23:35Z"
     },
     {
       "version": "0.1.6",
@@ -48,7 +54,9 @@
       "downloadUrl": "https://github.com/binarygeek119/cove-ai-plugins/releases/download/media-covers/v0.1.6/com.binarygeek119.media-covers-0.1.6.zip",
       "dependencies": {
         "com.binarygeek119.ai-provider": ">=0.2.2"
-      }
+      },
+      "checksum": "sha256:254beaf6d10b7e4ee08ff16d3408a4498d2cdce4dcae2040c32ba0698e23312c",
+      "releasedAt": "2026-12-20T17:23:35Z"
     }
   ]
 }

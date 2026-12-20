@@ -16,7 +16,8 @@
       "minCoveVersion": "1.5.1",
       "downloadUrl": "https://github.com/jiwenjimiran/clear-all-metadata/releases/download/v0.1.6/clear-all-metadata-0.1.6.zip",
       "dependencies": {},
-      "checksum": "sha256:d709e1602f33de366adb400b33761351a765d810b090157806ff21dd9c434711"
+      "checksum": "sha256:d709e1602f33de366adb400b33761351a765d810b090157806ff21dd9c434711",
+      "releasedAt": "2026-12-20T17:23:35Z"
     }
   ]
 }
