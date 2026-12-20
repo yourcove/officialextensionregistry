@@ -1871,6 +1871,9 @@
       "id": "cove.community.scrapers.ytdlp"
     },
     {
+      "id": "io.github.jiwenjimiran.duplicate-manager"
+    },
+    {
       "id": "io.github.jiwenjimiran.export-segment"
     },
     {
