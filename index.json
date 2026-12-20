@@ -5,6 +5,9 @@
       "id": "com.alextomas955.renamer"
     },
     {
+      "id": "com.coveclipper.clipper"
+    },
+    {
       "id": "com.midnightrider.animated-tag-previews"
     },
     {
@@ -1866,6 +1869,9 @@
     },
     {
       "id": "cove.community.scrapers.ytdlp"
+    },
+    {
+      "id": "io.github.jiwenjimiran.filesizes"
     },
     {
       "id": "io.github.jiwenjimiran.performer-highlights"
