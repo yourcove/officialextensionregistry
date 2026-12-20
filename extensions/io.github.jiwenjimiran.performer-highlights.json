@@ -17,7 +17,8 @@
       "minCoveVersion": "1.5.1",
       "downloadUrl": "https://github.com/jiwenjimiran/cove_performer_highlights/releases/download/v1.0.1/io.github.jiwenjimiran.performer-highlights-1.0.1.zip",
       "dependencies": {},
-      "checksum": "sha256:e97a0024c7f6415e745a890451a6b9b4554c48d8bebe9f06113a11b615628b21"
+      "checksum": "sha256:e97a0024c7f6415e745a890451a6b9b4554c48d8bebe9f06113a11b615628b21",
+      "releasedAt": "2026-12-20T17:16:35Z"
     }
   ]
 }

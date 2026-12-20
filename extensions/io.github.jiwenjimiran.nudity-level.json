@@ -17,7 +17,8 @@
       "minCoveVersion": "1.5.1",
       "downloadUrl": "https://github.com/jiwenjimiran/cove-nudity-level/releases/download/v1.2.1/io.github.jiwenjimiran.nudity-level-1.2.1.zip",
       "dependencies": {},
-      "checksum": "sha256:0f5b02807b8addf0030783f98b983587d845bb87dc0bed8844662e79ea27dc95"
+      "checksum": "sha256:0f5b02807b8addf0030783f98b983587d845bb87dc0bed8844662e79ea27dc95",
+      "releasedAt": "2026-12-20T17:16:35Z"
     }
   ]
 }

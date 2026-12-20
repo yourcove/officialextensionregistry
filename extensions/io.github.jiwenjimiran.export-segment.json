@@ -17,7 +17,8 @@
       "minCoveVersion": "1.5.1",
       "downloadUrl": "https://github.com/jiwenjimiran/export-segment-extension/releases/download/v0.2.0/export-segment-extension.zip",
       "dependencies": {},
-      "checksum": "sha256:af29a75e7fc6182ea0c1335d3e4ccc4f605ed43b5d59395fe75ccc56139550a9"
+      "checksum": "sha256:af29a75e7fc6182ea0c1335d3e4ccc4f605ed43b5d59395fe75ccc56139550a9",
+      "releasedAt": "2026-12-20T17:16:35Z"
     }
   ]
 }

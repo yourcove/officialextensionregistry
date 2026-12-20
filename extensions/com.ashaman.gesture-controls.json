@@ -17,7 +17,8 @@
       "minCoveVersion": "1.2.1",
       "downloadUrl": "https://github.com/Ashaman-GH/cove-gesture-controls/releases/download/v0.1.0/com.ashaman.gesture-controls-0.1.0.zip",
       "dependencies": {},
-      "checksum": "sha256:040278cdf7c24b341b2ca26ca8781e7c2f85aebbd57882101d2d8eeede140be1"
+      "checksum": "sha256:040278cdf7c24b341b2ca26ca8781e7c2f85aebbd57882101d2d8eeede140be1",
+      "releasedAt": "2026-12-20T17:16:35Z"
     }
   ],
   "kind": "extension"
