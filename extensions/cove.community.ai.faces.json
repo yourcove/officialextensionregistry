@@ -85,7 +85,8 @@
       "minCoveVersion": "1.9.0",
       "dependencies": {
         "cove.community.ai.core": ">=0.8.0"
-      }
+      },
+      "checksum": "sha256:c2af990d1980d672223284c39c2da5c6f98893eea42c7e9c40086b715514c29e"
     }
   ]
 }
