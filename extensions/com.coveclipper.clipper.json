@@ -17,6 +17,14 @@
       "downloadUrl": "https://github.com/coveclipper/cove-clipper/releases/download/v0.1.0/com.coveclipper.clipper-0.1.0.zip",
       "checksum": "sha256:a6c3d969854d85586762b7e8cadfff30d4555586fb336d477a9e291772c89c3b",
       "releasedAt": "2026-12-20T17:16:35Z"
+    },
+    {
+      "version": "0.7.1",
+      "changelog": "Adds optional Cove segments with titles, Export clip per row, Load from segments with a source filter, an optional video tag with a Tag existing clipped videos button, loop preview, nudge shortcuts and an Open Clipper tab shortcut. Full notes are on the GitHub release.",
+      "minCoveVersion": "1.7.0",
+      "downloadUrl": "https://github.com/coveclipper/cove-clipper/releases/download/v0.7.1/com.coveclipper.clipper-0.7.1.zip",
+      "checksum": "sha256:5d0fa391d811284f9da416fa3c7ed0e98f24edad059c438836d208c45323e1ee",
+      "dependencies": {}
     }
   ],
   "kind": "extension"
