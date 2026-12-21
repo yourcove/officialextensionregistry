@@ -24,7 +24,8 @@
       "minCoveVersion": "1.7.0",
       "downloadUrl": "https://github.com/coveclipper/cove-clipper/releases/download/v0.7.1/com.coveclipper.clipper-0.7.1.zip",
       "checksum": "sha256:5d0fa391d811284f9da416fa3c7ed0e98f24edad059c438836d208c45323e1ee",
-      "dependencies": {}
+      "dependencies": {},
+      "releasedAt": "2026-12-21T09:51:12Z"
     }
   ],
   "kind": "extension"
