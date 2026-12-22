@@ -2,9 +2,11 @@
   "id": "com.coveclipper.clipper",
   "sourceManifestUrl": "https://raw.githubusercontent.com/coveclipper/cove-clipper/main/src/Clipper/extension.json",
   "name": "Clipper",
-  "description": "Mark in/out points on a video and export clips as background jobs.",
-  "author": "Clipper contributors",
+  "description": "Cut clips from any video: mark In/Out points with hotkeys, nudge by frame or second, and export lossless or re-encoded (x264, x265, AV1) clips as background jobs. Includes presets, file name templates, optional Cove segments with titles and an optional video tag.",
+  "author": "coveclipper",
   "repositoryUrl": "https://github.com/coveclipper/cove-clipper",
+  "homepageUrl": "https://github.com/coveclipper/cove-clipper",
+  "readmeUrl": "https://raw.githubusercontent.com/coveclipper/cove-clipper/main/README.md",
   "categories": [
     "tools"
   ],
