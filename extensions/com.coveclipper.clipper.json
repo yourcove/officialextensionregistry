@@ -28,6 +28,14 @@
       "checksum": "sha256:5d0fa391d811284f9da416fa3c7ed0e98f24edad059c438836d208c45323e1ee",
       "dependencies": {},
       "releasedAt": "2026-12-21T09:51:12Z"
+    },
+    {
+      "version": "0.7.2",
+      "changelog": "Fixes installing from the registry: the extension id now matches the registry id. Before upgrading from 0.7.1 or older, export a backup in Clipper's settings, because Cove treats the new id as a new extension. Full notes are on the GitHub release.",
+      "minCoveVersion": "1.7.0",
+      "downloadUrl": "https://github.com/coveclipper/cove-clipper/releases/download/v0.7.2/com.coveclipper.clipper-0.7.2.zip",
+      "checksum": "sha256:a7605ccfbdf723011353a69694ec7dd3b30650efcdf2df689a57ed9e1f4f0cff",
+      "dependencies": {}
     }
   ],
   "kind": "extension"
