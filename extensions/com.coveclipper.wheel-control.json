@@ -1,0 +1,25 @@
+{
+  "id": "com.coveclipper.wheel-control",
+  "sourceManifestUrl": "https://raw.githubusercontent.com/coveclipper/cove-wheel-control/main/src/WheelControl/extension.json",
+  "name": "Wheel Control",
+  "description": "Scroll on the video player to change the volume on one half and seek on the other.",
+  "author": "coveclipper",
+  "repositoryUrl": "https://github.com/coveclipper/cove-wheel-control",
+  "homepageUrl": "https://github.com/coveclipper/cove-wheel-control",
+  "readmeUrl": "https://raw.githubusercontent.com/coveclipper/cove-wheel-control/main/README.md",
+  "categories": [
+    "media-player"
+  ],
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "changelog": "First release: scroll on one half of the video player to change the volume and on the other to seek, with swap, invert, step, acceleration and export/import settings. Works on segment pages too.",
+      "minCoveVersion": "1.7.0",
+      "downloadUrl": "https://github.com/coveclipper/cove-wheel-control/releases/download/v0.2.1/com.coveclipper.wheel-control-0.2.1.zip",
+      "checksum": "sha256:5a37760c008a7dfbf940328138f5edbc6d8c1f5ae5d943839c9a214a15b4b97a",
+      "dependencies": {}
+    }
+  ],
+  "kind": "extension"
+}
