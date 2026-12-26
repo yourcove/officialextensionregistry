@@ -1,0 +1,26 @@
+{
+  "id": "com.anastylosis.moansubs",
+  "sourceManifestUrl": "https://raw.githubusercontent.com/Anastylosis/MoanSubs/master/cove/src/extension.json",
+  "name": "MoanSubs",
+  "description": "Find, download, share and vote on subtitles for your videos on a MoanSubs server.",
+  "author": "Anastylosis",
+  "repositoryUrl": "https://github.com/Anastylosis/MoanSubs",
+  "homepageUrl": "https://moansubs.org",
+  "readmeUrl": "https://raw.githubusercontent.com/Anastylosis/MoanSubs/master/docs/user/cove.md",
+  "categories": [
+    "metadata",
+    "integration"
+  ],
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "0.9.0",
+      "changelog": "First release for Cove: a Subtitles tab with search, preview and download, badges on the video cards, sharing, votes and requests with a MoanSubs account, and jobs for the whole library.",
+      "minCoveVersion": "1.9.0",
+      "downloadUrl": "https://github.com/Anastylosis/MoanSubs/releases/download/v0.9.0/com.anastylosis.moansubs-0.9.0.zip",
+      "dependencies": {},
+      "checksum": "sha256:bbaaf9aa36484272ba0d5b75228b256c11a41ab16e6d6e5c9acb22cc66973797"
+    }
+  ],
+  "kind": "extension"
+}
