@@ -56,7 +56,8 @@
       "checksum": "sha256:56d30fb038f6926d6f16b57570e87805d0f88ac7bd5fba30e8b39089c69fe010",
       "dependencies": {
         "cove.community.ai.core": ">=0.6.0"
-      }
+      },
+      "releasedAt": "2027-01-01T13:50:58Z"
     }
   ],
   "name": "Segment Studio",
