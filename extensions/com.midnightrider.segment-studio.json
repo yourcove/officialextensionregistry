@@ -47,6 +47,16 @@
         "cove.community.ai.core": ">=0.6.0"
       },
       "releasedAt": "2026-12-19T04:38:29Z"
+    },
+    {
+      "version": "0.4.0",
+      "changelog": "Segment Studio's Segments list is much faster on large libraries when paging, sorting by creation time, filtering by several tags and searching. A new \"Play a segment when I select it\" setting, off by default and saved per user, plays a segment from its start when you select it and pauses at its end. Segment cards now follow the layout of Cove's own, with a hover preview, a link to edit the segment and a link to open its video at the segment's start. In Basic mode, the Videos tab now removes filters that need Full mode and says so, instead of showing an empty list.",
+      "minCoveVersion": "1.7.0",
+      "downloadUrl": "https://github.com/MinasukiHikimuna/MidnightRider-Cove/releases/download/com.midnightrider.segment-studio/v0.4.0/com.midnightrider.segment-studio-0.4.0.zip",
+      "checksum": "sha256:56d30fb038f6926d6f16b57570e87805d0f88ac7bd5fba30e8b39089c69fe010",
+      "dependencies": {
+        "cove.community.ai.core": ">=0.6.0"
+      }
     }
   ],
   "name": "Segment Studio",
